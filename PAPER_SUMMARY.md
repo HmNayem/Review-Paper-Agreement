@@ -15,3 +15,7 @@ The simulation section applies several model families to synthetic continuous, c
 The broader practical message is that a performance measure should be selected to match the prediction target, outcome type, and decision context. Complementary measures are often needed to assess accuracy, calibration, discrimination, agreement, and uncertainty. The simulations are illustrative and should not be read as a general ranking of model classes.
 
 *This summary is based on the December 17 manuscript supplied with the project. The manuscript itself is not included in this repository.*
+
+## References
+
+The full bibliography from the review is available in [`REFERENCES.md`](REFERENCES.md).

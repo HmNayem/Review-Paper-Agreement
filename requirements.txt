@@ -3,3 +3,4 @@ scipy>=1.10
 matplotlib>=3.7
 scikit-learn>=1.7
 statsmodels>=0.14
+pandas>=2.0

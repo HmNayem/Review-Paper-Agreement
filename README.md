@@ -1,4 +1,4 @@
-# Agreement and Beyond: A Comprehensive Review of Model Performance Measures
+# A Review of Agreement and Predictive Performance Measures for Model Assessment and Validation
 
 **HM Nayem and B. M. Golam Kibria**  
 Department of Mathematics and Statistics, Florida International University
@@ -67,6 +67,6 @@ The figure-data step refits the count, binary, and multiclass examples. Outputs 
 
 Random-number generators are seeded to make the simulations reproducible. Results may vary across library versions or hardware.
 
-## Citation
+## References
 
-Nayem, H. and Kibria, B. M. G. *Agreement and Beyond: A Comprehensive Review of Model Performance Measures*. See [`REFERENCES.md`](REFERENCES.md) for the works cited in the review.
+The complete reference list is in [`REFERENCES.md`](REFERENCES.md).

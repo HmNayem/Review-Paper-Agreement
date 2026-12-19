@@ -1,6 +1,8 @@
 # References
 
-Bibliography transcribed from the accompanying review manuscript. The manuscript PDF is not included in this repository.
+Akaike, H. (1974), “A New Look at the Statistical Model Identification,” IEEE Transactions on Automatic Control, 19, 716–723.
+
+Altman, D. G., and Bland, J. M. (1983), “Measurement in Medicine: The Analysis of Method Comparison Studies,” The Statistician, 32, 307–317.
 
 Anderson, S., and Hauck, W. W. (1990), “Consideration of Individual Bioequivalence,” Journal of Pharmacokinetics and Biopharmaceutics, 18, 259–273.
 
@@ -9,6 +11,8 @@ Angelopoulos, A. N., and Bates, S. (2023), “Conformal Prediction: A Gentle Int
 Arlot, S., and Celisse, A. (2010), “A Survey of Cross-Validation Procedures for Model Selection,” Statistics Surveys, 4, 40–79.
 
 Bamber, D. (1975), “The Area Above the Ordinal Dominance Graph and the Area Below the Receiver Operating Characteristic Graph,” Journal of Mathematical Psychology, 12, 387–415.
+
+Baringhaus, L., and Franz, C. (2004), “On a New Multivariate Two-Sample Test,” Journal of Multivariate Analysis, 88, 190–206.
 
 Barnhart, H. X., and Williamson, J. M. (2001), “Modeling Concordance Correlation via GEE to Evaluate Reproducibility,” Biometrics, 57, 931–940.
 
@@ -42,7 +46,7 @@ Carrasco, J. L., and Jover, L. (2005), “Concordance Correlation Coefficient Ap
 
 Carstensen, B., Simpson, J., and Gurrin, L. C. (2008), “Statistical Models for Assessing Agreement in Method Comparison Studies With Replicate Measurements,” The International Journal of Biostatistics, 4(1).
 
-Chen, T., and Guestrin, C. (2016), “XGBoost: A Scalable Tree Boosting System,” in Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining, pp. 785– 794.
+Chen, T., and Guestrin, C. (2016), “XGBoost: A Scalable Tree Boosting System,” in Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining, pp. 785–794.
 
 Chicco, D., and Jurman, G. (2020), “The Advantages of the Matthews Correlation Coefficient (MCC) over F1 Score and Accuracy in Binary Classification Evaluation,” BMC Genomics, 21, 6.
 
@@ -56,23 +60,29 @@ Cohen, J. (1968), “Weighted Kappa: Nominal Scale Agreement with Provision for 
 
 Collins, G. S., Reitsma, J. B., Altman, D. G., and Moons, K. G. M. (2015), “Transparent Reporting of a Multivariable Prediction Model for Individual Prognosis or Diagnosis (TRIPOD): The TRIPOD Statement,” Annals of Internal Medicine, 162, 55–63.
 
-Collins, G. S., Moons, K. G. M., Dhiman, P., Riley, R. D., Beam, A. L., Van Calster, B., et al. (2024), “TRIPOD+AI Statement: Updated Guidance for Reporting Clinical Prediction Models That Use Regression or Machine Learning Methods,” BMJ, 385, e078378.
+Collins, G. S., Moons, K. G. M., Dhiman, P., Riley, R. D., Beam, A. L., Van Calster, B., et al. (2024), “TRIPOD+AI Statement: Updated Guidance for Reporting Clinical Prediction Models That Use Regression or Machine Learning Methods,” BMJ, 385, e078378.
 
-Cornbleet, P. J., and Gochman, N. (1979), “Incorrect Least-Squares Regression Coefficients in Method- Comparison Analysis,” Clinical Chemistry, 25, 432–438.
+Cornbleet, P. J., and Gochman, N. (1979), “Incorrect Least-Squares Regression Coefficients in Method-Comparison Analysis,” Clinical Chemistry, 25, 432–438.
 
 Cortes, C., and Vapnik, V. (1995), “Support-Vector Networks,” Machine Learning, 20, 273–297.
 
-Cox, D. R. (1958), “Two Further Applications of a Model for Binary Regression,” Biometrika, 45, 562– 565.
+Cox, D. R. (1958), “Two Further Applications of a Model for Binary Regression,” Biometrika, 45, 562–565.
+
+Cox, D. R., and Snell, E. J. (1989), Analysis of Binary Data (2nd ed.), London: Chapman & Hall.
 
 Craven, P., and Wahba, G. (1979), “Smoothing Noisy Data with Spline Functions,” Numerische Mathematik, 31, 377–403.
 
 Czado, C., Gneiting, T., and Held, L. (2009), “Predictive Model Assessment for Count Data,” Biometrics, 65, 1254–1261.
 
-Davis, J., and Goadrich, M. (2006), “The Relationship Between Precision-Recall and ROC Curves,” in Proceedings of the 23rd International Conference on Machine Learning, pp. 233–240. Davis, R. A., Fokianos, K., Holan, S. H., Joe, H., Livsey, J., Lund, R., Pipiras, V., and Ravishanker, N. (2021), “Count Time Series: A Methodological Review,” Journal of the American Statistical Association, 116, 1533–1547.
+Davis, J., and Goadrich, M. (2006), “The Relationship Between Precision-Recall and ROC Curves,” in Proceedings of the 23rd International Conference on Machine Learning, pp. 233–240.
 
-Dawid, A. P. (1984), “Present Position and Potential Developments: Some Personal Views. Statistical Theory: The Prequential Approach,” Journal of the Royal Statistical Society, Series A, 147, 278– 292.
+Davis, R. A., Fokianos, K., Holan, S. H., Joe, H., Livsey, J., Lund, R., Pipiras, V., and Ravishanker, N. (2021), “Count Time Series: A Methodological Review,” Journal of the American Statistical Association, 116, 1533–1547.
 
-DeLong, E. R., DeLong, D. M., and Clarke-Pearson, D. L. (1988), “Comparing the Areas Under Two or More Correlated Receiver Operating Characteristic Curves: A Nonparametric Approach,” Biometrics, 44, 837–845. Demšar, J. (2006), “Statistical Comparisons of Classifiers over Multiple Data Sets,” Journal of Machine Learning Research, 7, 1–30.
+Dawid, A. P. (1984), “Present Position and Potential Developments: Some Personal Views. Statistical Theory: The Prequential Approach,” Journal of the Royal Statistical Society, Series A, 147, 278–292.
+
+DeLong, E. R., DeLong, D. M., and Clarke-Pearson, D. L. (1988), “Comparing the Areas Under Two or More Correlated Receiver Operating Characteristic Curves: A Nonparametric Approach,” Biometrics, 44, 837–845.
+
+Demšar, J. (2006), “Statistical Comparisons of Classifiers over Multiple Data Sets,” Journal of Machine Learning Research, 7, 1–30.
 
 Diebold, F. X., and Mariano, R. S. (1995), “Comparing Predictive Accuracy,” Journal of Business & Economic Statistics, 13, 253–263.
 
@@ -98,7 +108,7 @@ Fleiss, J. L., and Cohen, J. (1973), “The Equivalence of Weighted Kappa and th
 
 Friedman, J. H. (2001), “Greedy Function Approximation: A Gradient Boosting Machine,” The Annals of Statistics, 29, 1189–1232.
 
-Gal, Y., and Ghahramani, Z. (2016), “Dropout as a Bayesian Approximation: Representing Model Uncertainty in Deep Learning,” in Proceedings of the 33rd International Conference on Machine Learning, pp. 1050–1059.
+Gal, Y., and Ghahramani, Z. (2016), “Dropout as a Bayesian Approximation: Representing Model Uncertainty in Deep Learning,” in Proceedings of the 33rd International Conference on Machine Learning, pp. 1050–1059.
 
 Gelman, A., Carlin, J. B., Stern, H. S., Dunson, D. B., Vehtari, A., and Rubin, D. B. (2013), Bayesian Data Analysis (3rd ed.), Boca Raton, FL: CRC Press.
 
@@ -116,7 +126,9 @@ Goodfellow, I., Bengio, Y., and Courville, A. (2016), Deep Learning, Cambridge, 
 
 Gorodkin, J. (2004), “Comparing Two K-Category Assignments by a K-Category Correlation Coefficient,” Computational Biology and Chemistry, 28, 367–374.
 
-Guo, C., Pleiss, G., Sun, Y., and Weinberger, K. Q. (2017), “On Calibration of Modern Neural Networks,” in Proceedings of the 34th International Conference on Machine Learning, pp. 1321– 1330.
+Guo, C., Pleiss, G., Sun, Y., and Weinberger, K. Q. (2017), “On Calibration of Modern Neural Networks,” in Proceedings of the 34th International Conference on Machine Learning, pp. 1321–1330.
+
+Gupta, C., and Ramdas, A. (2022), “Top-Label Calibration and Multiclass-to-Binary Reductions,” in International Conference on Learning Representations.
 
 Gwet, K. L. (2008), “Computing Inter-Rater Reliability and Its Variance in the Presence of High Agreement,” British Journal of Mathematical and Statistical Psychology, 61, 29–48.
 
@@ -150,27 +162,31 @@ Kleiber, C., and Zeileis, A. (2016), “Visualizing Count Data Regressions Using
 
 Koenker, R., and Bassett, G. (1978), “Regression Quantiles,” Econometrica, 46, 33–50.
 
-Kohavi, R. (1995), “A Study of Cross-Validation and Bootstrap for Accuracy Estimation and Model Selection,” in Proceedings of the 14th International Joint Conference on Artificial Intelligence, pp. 1137–1143.
+Kohavi, R. (1995), “A Study of Cross-Validation and Bootstrap for Accuracy Estimation and Model Selection,” in Proceedings of the 14th International Joint Conference on Artificial Intelligence, pp. 1137–1143.
 
 Krippendorff, K. (2004), Content Analysis: An Introduction to Its Methodology (2nd ed.), Thousand Oaks, CA: Sage.
 
-Lakshminarayanan, B., Pritzel, A., and Blundell, C. (2017), “Simple and Scalable Predictive Uncertainty Estimation Using Deep Ensembles,” in Advances in Neural Information Processing Systems 30, pp. 6402–6413.
+Krutchkoff, R. G. (1967), “Classical and Inverse Regression Methods of Calibration,” Technometrics, 9, 425–439.
+
+Kull, M., Perello-Nieto, M., Kängsepp, M., Silva Filho, T., Song, H., and Flach, P. (2019), “Beyond Temperature Scaling: Obtaining Well-Calibrated Multi-Class Probabilities with Dirichlet Calibration,” in Advances in Neural Information Processing Systems 32, pp. 12316–12326.
+
+Lakshminarayanan, B., Pritzel, A., and Blundell, C. (2017), “Simple and Scalable Predictive Uncertainty Estimation Using Deep Ensembles,” in Advances in Neural Information Processing Systems 30, pp. 6402–6413.
 
 Lambert, D. (1992), “Zero-Inflated Poisson Regression, with an Application to Defects in Manufacturing,” Technometrics, 34, 1–14.
 
 LeCun, Y., Bengio, Y., and Hinton, G. (2015), “Deep Learning,” Nature, 521, 436–444.
 
-Lei, J., G’Sell, M., Rinaldo, A., Tibshirani, R. J., and Wasserman, L. (2018), “Distribution-Free Predictive Inference for Regression,” Journal of the American Statistical Association, 113, 1094– 1111.
+Lei, J., G’Sell, M., Rinaldo, A., Tibshirani, R. J., and Wasserman, L. (2018), “Distribution-Free Predictive Inference for Regression,” Journal of the American Statistical Association, 113, 1094–1111.
 
 Lin, L. I. (1989), “A Concordance Correlation Coefficient to Evaluate Reproducibility,” Biometrics, 45, 255–268.
 
 Lin, L. I. (2000), “Total Deviation Index for Measuring Individual Agreement with Applications in Laboratory Performance and Bioequivalence,” Statistics in Medicine, 19, 255–270.
 
-Lin, L., Hedayat, A. S., and Wu, W. (2012), Statistical Tools for Measuring Agreement, New York: Springer.
-
 Lin, L., Hedayat, A. S., Sinha, B., and Yang, M. (2002), “Statistical Methods in Assessing Agreement: Models, Issues, and Tools,” Journal of the American Statistical Association, 97, 257–270.
 
-Martin, R. (2026), “Possibilistic Inferential Models: A Review,” Journal of the American Statistical Association, 121, 807–826.
+Lin, L., Hedayat, A. S., and Wu, W. (2012), Statistical Tools for Measuring Agreement, New York: Springer.
+
+Martin, R. (2026), “Possibilistic Inferential Models: A Review,” Journal of the American Statistical Association, 121, 807–826. DOI: 10.1080/01621459.2025.2606127.
 
 Matheson, J. E., and Winkler, R. L. (1976), “Scoring Rules for Continuous Probability Distributions,” Management Science, 22, 1087–1096.
 
@@ -178,11 +194,11 @@ Matthews, B. W. (1975), “Comparison of the Predicted and Observed Secondary St
 
 McCullagh, P., and Nelder, J. A. (1989), Generalized Linear Models (2nd ed.), London: Chapman & Hall.
 
-McFadden, D. (1974), “Conditional Logit Analysis of Qualitative Choice Behavior,” in Frontiers in Econometrics, ed. P. Zarembka, New York: Academic Press, pp. 105–142.
+McFadden, D. (1974), “Conditional Logit Analysis of Qualitative Choice Behavior,” in Frontiers in Econometrics, ed. P. Zarembka, New York: Academic Press, pp. 105–142.
 
 McNemar, Q. (1947), “Note on the Sampling Error of the Difference Between Correlated Proportions or Percentages,” Psychometrika, 12, 153–157.
 
-Mincer, J. A., and Zarnowitz, V. (1969), “The Evaluation of Economic Forecasts,” in Economic Forecasts and Expectations, ed. J. A. Mincer, New York: National Bureau of Economic Research, pp. 3–46.
+Mincer, J. A., and Zarnowitz, V. (1969), “The Evaluation of Economic Forecasts,” in Economic Forecasts and Expectations, ed. J. A. Mincer, New York: National Bureau of Economic Research, pp. 3–46.
 
 Mullahy, J. (1986), “Specification and Testing of Some Modified Count Data Models,” Journal of Econometrics, 33, 341–365.
 
@@ -190,9 +206,9 @@ Murphy, A. H. (1973), “A New Vector Partition of the Probability Score,” Jou
 
 Murphy, A. H. (1988), “Skill Scores Based on the Mean Square Error and Their Relationships to the Correlation Coefficient,” Monthly Weather Review, 116, 2417–2424.
 
-Nadeau, C., and Bengio, Y. (2003), “Inference for the Generalization Error,” Machine Learning, 52, 239– 281.
+Nadeau, C., and Bengio, Y. (2003), “Inference for the Generalization Error,” Machine Learning, 52, 239–281.
 
-Naeini, M. P., Cooper, G. F., and Hauskrecht, M. (2015), “Obtaining Well Calibrated Probabilities Using Bayesian Binning,” in Proceedings of the 29th AAAI Conference on Artificial Intelligence, pp. 2901–2907.
+Naeini, M. P., Cooper, G. F., and Hauskrecht, M. (2015), “Obtaining Well Calibrated Probabilities Using Bayesian Binning,” in Proceedings of the 29th AAAI Conference on Artificial Intelligence, pp. 2901–2907.
 
 Nagelkerke, N. J. D. (1991), “A Note on a General Definition of the Coefficient of Determination,” Biometrika, 78, 691–692.
 
@@ -206,7 +222,9 @@ Passing, H., and Bablok, W. (1983), “A New Biometrical Procedure for Testing t
 
 Pencina, M. J., D’Agostino, R. B., Sr., D’Agostino, R. B., Jr., and Vasan, R. S. (2008), “Evaluating the Added Predictive Ability of a New Marker: From Area Under the ROC Curve to Reclassification and Beyond,” Statistics in Medicine, 27, 157–172.
 
-Platt, J. C. (1999), “Probabilistic Outputs for Support Vector Machines and Comparisons to Regularized Likelihood Methods,” in Advances in Large Margin Classifiers, eds. A. J. Smola, P. Bartlett, B. Schölkopf, and D. Schuurmans, Cambridge, MA: MIT Press, pp. 61–74.
+Platt, J. C. (1999), “Probabilistic Outputs for Support Vector Machines and Comparisons to Regularized Likelihood Methods,” in Advances in Large Margin Classifiers, eds. A. J. Smola, P. Bartlett, B. Schölkopf, and D. Schuurmans, Cambridge, MA: MIT Press, pp. 61–74.
+
+Roberts, D. R., Bahn, V., Ciuti, S., Boyce, M. S., Elith, J., Guillera-Arroita, G., Hauenstein, S., Lahoz-Monfort, J. J., Schröder, B., Thuiller, W., Warton, D. I., Wintle, B. A., Hartig, F., and Dormann, C. F. (2017), “Cross-Validation Strategies for Data with Temporal, Spatial, Hierarchical, or Phylogenetic Structure,” Ecography, 40, 913–929.
 
 Romano, Y., Patterson, E., and Candès, E. (2019), “Conformalized Quantile Regression,” in Advances in Neural Information Processing Systems 32.
 
@@ -222,7 +240,9 @@ Shrout, P. E., and Fleiss, J. L. (1979), “Intraclass Correlations: Uses in Ass
 
 Sokolova, M., and Lapalme, G. (2009), “A Systematic Analysis of Performance Measures for Classification Tasks,” Information Processing & Management, 45, 427–437.
 
-Spiegelhalter, D. J., Best, N. G., Carlin, B. P., and van der Linde, A. (2002), “Bayesian Measures of Model Complexity and Fit,” Journal of the Royal Statistical Society, Series B, 64, 583–639. Steyerberg, E. W., Vickers, A. J., Cook, N. R., Gerds, T., Gonen, M., Obuchowski, N., Pencina, M. J., and Kattan, M. W. (2010), “Assessing the Performance of Prediction Models: A Framework for Traditional and Novel Measures,” Epidemiology, 21, 128–138.
+Spiegelhalter, D. J., Best, N. G., Carlin, B. P., and van der Linde, A. (2002), “Bayesian Measures of Model Complexity and Fit,” Journal of the Royal Statistical Society, Series B, 64, 583–639.
+
+Steyerberg, E. W., Vickers, A. J., Cook, N. R., Gerds, T., Gonen, M., Obuchowski, N., Pencina, M. J., and Kattan, M. W. (2010), “Assessing the Performance of Prediction Models: A Framework for Traditional and Novel Measures,” Epidemiology, 21, 128–138.
 
 Stone, M. (1974), “Cross-Validatory Choice and Assessment of Statistical Predictions,” Journal of the Royal Statistical Society, Series B, 36, 111–147.
 
@@ -230,17 +250,21 @@ Stone, M. (1977), “An Asymptotic Equivalence of Choice of Model by Cross-Valid
 
 Tang, F., Kibria, B. M. G., and Xie, H. (2013), “Some Statistical Methods in Assessing Linear Relational Agreement: An Empirical Comparative Study,” Communications in Statistics—Simulation and Computation, 42, 263–279.
 
+Tashman, L. J. (2000), “Out-of-Sample Tests of Forecasting Accuracy: An Analysis and Review,” International Journal of Forecasting, 16, 437–450.
+
 Tibshirani, R. (1996), “Regression Shrinkage and Selection via the Lasso,” Journal of the Royal Statistical Society, Series B, 58, 267–288.
 
-Tjur, T. (2009), “Coefficients of Determination in Logistic Regression Models—A New Proposal: The Coefficient of Discrimination,” The American Statistician, 63, 366–372. Van Calster, B., McLernon, D. J., van Smeden, M., Wynants, L., and Steyerberg, E. W. (2019), “Calibration: The Achilles Heel of Predictive Analytics,” BMC Medicine, 17, 230.
+Tjur, T. (2009), “Coefficients of Determination in Logistic Regression Models—A New Proposal: The Coefficient of Discrimination,” The American Statistician, 63, 366–372.
+
+Van Calster, B., McLernon, D. J., van Smeden, M., Wynants, L., and Steyerberg, E. W. (2019), “Calibration: The Achilles Heel of Predictive Analytics,” BMC Medicine, 17, 230.
 
 Varma, S., and Simon, R. (2006), “Bias in Error Estimation When Using Cross-Validation for Model Selection,” BMC Bioinformatics, 7, 91.
 
-Vehtari, A., Gelman, A., and Gabry, J. (2017), “Practical Bayesian Model Evaluation Using Leave-One- Out Cross-Validation and WAIC,” Statistics and Computing, 27, 1413–1432.
+Vehtari, A., Gelman, A., and Gabry, J. (2017), “Practical Bayesian Model Evaluation Using Leave-One-Out Cross-Validation and WAIC,” Statistics and Computing, 27, 1413–1432.
 
 Vickers, A. J., and Elkin, E. B. (2006), “Decision Curve Analysis: A Novel Method for Evaluating Prediction Models,” Medical Decision Making, 26, 565–574.
 
-Vonesh, E. F., Chinchilli, V. M., and Pu, K. (1996), “Goodness-of-Fit in Generalized Nonlinear Mixed- Effects Models,” Biometrics, 52, 572–587.
+Vonesh, E. F., Chinchilli, V. M., and Pu, K. (1996), “Goodness-of-Fit in Generalized Nonlinear Mixed-Effects Models,” Biometrics, 52, 572–587.
 
 Vovk, V., Gammerman, A., and Shafer, G. (2005), Algorithmic Learning in a Random World, New York: Springer.
 
@@ -256,6 +280,6 @@ Wood, S. N. (2017), Generalized Additive Models: An Introduction with R (2nd ed.
 
 Youden, W. J. (1950), “Index for Rating Diagnostic Tests,” Cancer, 3, 32–35.
 
-Zadrozny, B., and Elkan, C. (2002), “Transforming Classifier Scores into Accurate Multiclass Probability Estimates,” in Proceedings of the 8th ACM SIGKDD International Conference on Knowledge Discovery and Data Mining, pp. 694–699.
+Zadrozny, B., and Elkan, C. (2002), “Transforming Classifier Scores into Accurate Multiclass Probability Estimates,” in Proceedings of the 8th ACM SIGKDD International Conference on Knowledge Discovery and Data Mining, pp. 694–699.
 
 Zegers, F. E., and ten Berge, J. M. F. (1985), “A Family of Association Coefficients for Metric Scales,” Psychometrika, 50, 17–24.

@@ -1,6 +1,6 @@
 # Paper summary
 
-**“Agreement and Beyond: A Comprehensive Review of Model Performance Measures”** by HM Nayem and B. M. Golam Kibria brings together methods for assessing predictive performance that have developed across measurement science, classical statistics, Bayesian modeling, forecasting, machine learning, and deep learning.
+**“A Review of Agreement and Predictive Performance Measures for Model Assessment and Validation”** by HM Nayem and B. M. Golam Kibria brings together methods for assessing predictive performance that have developed across measurement science, classical statistics, Bayesian modeling, forecasting, machine learning, and deep learning.
 
 ## Main contribution
 

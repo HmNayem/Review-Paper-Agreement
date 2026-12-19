@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Monte Carlo study for Section 3 ("Illustration") of
-"Agreement and Beyond: A Comprehensive Review of Model Performance Measures"
+"A Review of Agreement and Predictive Performance Measures for Model Assessment and Validation"
 (H. M. Nayem and B. M. G. Kibria).
 
 For each repetition r = 1, ..., R and each of the four examples
